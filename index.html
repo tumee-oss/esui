@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Esuid zoriulav 🎀</title>
+
+  <style>
+    .couple-sticker {
+      width: 200px;
+      max-width: 50%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      margin: 15px auto;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 24px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #bd4f83;
+      background: linear-gradient(135deg, #ffe3ef, #fff6fa, #ffd5e8);
+      overflow-x: hidden;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      padding: 30px 22px;
+      border: 3px solid white;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, .82);
+      box-shadow: 0 12px 40px #e98bb644;
+    }
+
+    .bow {
+      font-size: 66px;
+      animation: bounce 2s infinite;
+    }
+
+    h1 {
+      font-size: 27px;
+      line-height: 1.4;
+      margin: 12px 0;
+    }
+
+    p {
+      line-height: 1.7;
+    }
+
+    input {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin: 18px 0 12px;
+      border: 2px solid #ffc0da;
+      border-radius: 18px;
+      text-align: center;
+      font-size: 18px;
+      outline: none;
+      background: #fffafd;
+    }
+
+    input:focus {
+      border-color: #ed75aa;
+    }
+
+    button {
+      border: none;
+      border-radius: 30px;
+      padding: 14px 22px;
+      margin: 7px 3px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform .2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .primary {
+      color: white;
+      background: linear-gradient(135deg, #ff83b5, #eb5998);
+      box-shadow: 0 5px 14px #ef80ad55;
+    }
+
+    .secondary {
+      color: #d34f8c;
+      background: white;
+      border: 2px solid #ffc4dc;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .letter {
+      margin-top: 22px;
+      padding: 20px 15px;
+      border: 2px dashed #f5a9ca;
+      border-radius: 22px;
+      background: #fff4f9;
+      animation: appear .8s ease;
+    }
+
+    .letter p {
+      white-space: pre-line;
+    }
+
+    #message {
+      min-height: 24px;
+      font-size: 14px;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -30px;
+      pointer-events: none;
+      animation: floatUp 5s linear forwards;
+      z-index: 2;
+    }
+
+    .footer {
+      margin-top: 22px;
+      font-size: 13px;
+      color: #d58aaa;
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(-3deg);
+      }
+
+      50% {
+        transform: translateY(-8px) rotate(3deg);
+      }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatUp {
+      to {
+        transform: translateY(-110vh) rotate(30deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="bow">
+      <img src="images/couple-sticker.png" alt="Our photo" class="couple-sticker">
+    </div>
+
+    <h1>cmd zoriulsan nuuts ♡</h1>
+    <p>zuvhn cmd zoriulgdsn.<br>
+      nuuts kodo hiigd uz, hair! 💌</p>
+
+    <form id="codeForm">
+      <input id="secretCode" type="password" placeholder="♡ Нууц код ♡" autocomplete="off" required>
+      <button class="primary" type="submit">
+        Нээх 💗
+      </button>
+    </form>
+
+    <p id="message" role="status"></p>
+
+    <section id="letter" class="letter hidden">
+      <div style="font-size:48px">💌🌷💞</div>
+      <h2>esuid zoriulv ♡</h2>
+
+      <p id="loveText">cmte ucirj taniltssnn mni hamgin tom goy dursmj beleg.
+
+        cmd dnda bayrldg shuuu.
+        unudr, marsgh, urgelj. 💗
+        ocih hurtl evte nairtai goy bj bgd uulziii 😘
+        dulaan huvtsa umsd daarku haniad hurku bj bgarai jayu💗
+        bi cmd bur zunduu zunduuu hairtai juuu 😘❤️</p>
+      <button id="giftButton" class="primary" type="button">
+        eniig dhiad neegd uzde🎁
+      </button>
+
+      <div id="gift" class="hidden">
+        <div style="font-size:68px">🎁💖✨</div>
+        <h2>ci bl ndd irsn hamgiin gy belg! 🥹</h2>
+        <p>cmtai hamt mash ih olon dursmj buteej ungruulmer bn.</p>
+        <p>cmg dndaa uurlulj gomdooj bdgt uujlaraii, cmd bi zunduuu hairtai juuuuu😘❤️ ♡</p>
+      </div>
+    </section>
+
+    <div class="footer">Made with tumee, just for esui ♡</div>
+  </main>
+
+  <!-- Email мэдэгдлийн form -->
+  <form id="emailForm" action="https://formsubmit.co/tumbash81@gmail.com" method="POST" target="emailFrame"
+    class="hidden">
+    <input type="hidden" name="_subject" value="💗 Тэр чиний бэлгийг нээлээ!">
+    <input type="hidden" name="message" value="Найз охин чинь website дээрх нууц бэлгийг нээлээ! 💌">
+    <input type="hidden" name="_template" value="table">
+  </form>
+
+  <iframe name="emailFrame" title="Email илгээх" class="hidden"></iframe>
+
+  <script>
+    const SECRET_CODE = "esui";
+
+    const codeForm = document.getElementById("codeForm");
+    const codeInput = document.getElementById("secretCode");
+    const message = document.getElementById("message");
+    const letter = document.getElementById("letter");
+    const giftButton = document.getElementById("giftButton");
+    const gift = document.getElementById("gift");
+
+    codeForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      if (codeInput.value.trim() === SECRET_CODE) {
+        letter.classList.remove("hidden");
+        message.textContent = "yg zuv kod bicle, hairrr! 💗";
+        codeForm.classList.add("hidden");
+        codeInput.value = "";
+        makeHearts();
+      } else {
+        message.textContent = "uu, kodoo buruu biccle. dhiad uzde esuii ♡";
+        codeInput.value = "";
+        codeInput.focus();
+      }
+    });
+
+    giftButton.addEventListener("click", function () {
+      gift.classList.remove("hidden");
+      giftButton.disabled = true;
+      giftButton.textContent = "neegdlee 💖";
+
+      makeHearts();
+
+      const emailForm = document.getElementById("emailForm");
+      emailForm.submit();
+    });
+
+    function makeHearts() {
+      const symbols = ["💗", "💕", "💖", "🎀", "✨"];
+
+      for (let i = 0; i < 18; i++) {
+        const heart = document.createElement("span");
+        heart.className = "heart";
+        heart.textContent = symbols[
+          Math.floor(Math.random() * symbols.length)
+        ];
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDelay = Math.random() * 2 + "s";
+        heart.style.fontSize = (18 + Math.random() * 20) + "px";
+
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 7000);
+      }
+    }
+  </script>
+</body>
+
+</html>
